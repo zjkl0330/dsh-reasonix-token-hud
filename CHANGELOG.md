@@ -1,0 +1,32 @@
+# Changelog
+
+## dshgo 1.0.1-android
+
+Compatibility with DSH 0.3.x: `engines.dsh` now accepts `>=0.2.1-rc.2 <0.4.0-0`
+(it previously excluded every 0.3 release), and the `dshGo` manifest is declared
+explicitly — the composer action「复制用量」, the composer strip and the
+「用量与费用」panel. No runtime behaviour changes.
+
+## 1.0.2 — 2026-11-01
+
+Metadata fix: the package now points at the actual repository,
+<https://github.com/zjkl0330/dsh-reasonix-token-hud>. No runtime changes.
+
+## 1.0.1 — 2026-11-01
+
+First public release, renamed from the internal `dsh-usage-hud` build.
+
+- Right-sidebar tab「用量与费用」: session cost, context occupancy, token
+  breakdown, cost composition, per-model peak/off-peak split and editable rates.
+- Conversation-header cost pill; click opens the sidebar tab.
+- Composer-dock balance chip next to「缓存命中」, fed by the first-party account
+  controller (`ctx.remote.account.getBalance`) and refreshed on click / every
+  five minutes.
+- Host-side `usageMeter` session projection: per-sample provider/model and
+  peak/off-peak attribution with token-meter-compatible replacement and retry
+  semantics.
+- 29 Node tests covering the fold, pricing, rendering and plugin registration.
+
+## 0.1.0 — 2026-11-01
+
+Internal build before the public rename: sidebar tab, header pill, cost estimate.
