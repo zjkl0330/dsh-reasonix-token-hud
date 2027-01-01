@@ -14,26 +14,40 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "用量与费用", "en": "Usage & Cost" },
+    "title": {
+      "zh": "用量与费用",
+      "en": "Usage & Cost"
+    },
     "icon": "coin",
     "wants": [],
     "contributes": {
       "composer.actions": [
         {
           "id": "copy",
-          "label": { "zh": "复制用量", "en": "Copy usage" },
+          "label": {
+            "zh": "复制用量",
+            "en": "Copy usage"
+          },
           "icon": "copy"
         }
       ],
       "composer.strip": [
-        { "id": "strip", "icon": "coin", "panel": "hud" }
+        {
+          "id": "strip",
+          "icon": "coin",
+          "panel": "hud"
+        }
       ],
       "panels": [
         {
           "id": "hud",
           "title": "用量与费用",
           "icon": "coin",
-          "placement": ["session.tab", "features", "chat.panel"]
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
         }
       ]
     }
