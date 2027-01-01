@@ -132,9 +132,22 @@ function boot() {
 const panelProps = {
 	useProjection: (key) => fixtures[key],
 	useSession: (select) => select({ running: true }),
-	sessionId: "s-1",
-	open: () => {}
+	sessionId: "session-test"
 };
+
+test("the tab type registers a page kind with one guide entry", () => {
+	const { tabTypes } = boot();
+	assert.equal(tabTypes.length, 1);
+	const type = tabTypes[0];
+	assert.equal(type.id, "reasonix-token-hud");
+	assert.equal(type.kind, "reasonix-token-hud");
+	assert.equal(type.title(), "用量与费用");
+	assert.ok(Array.isArray(type.guide));
+	assert.equal(type.guide.length, 1);
+	assert.equal(type.guide[0].id, "reasonix-token-hud");
+	assert.equal(type.guide[0].order, 40);
+	assert.equal(type.guide[0].title(), "用量与费用");
+});
 
 test("the tab body, header pill and dock chip all register", () => {
 	const { slots } = boot();
