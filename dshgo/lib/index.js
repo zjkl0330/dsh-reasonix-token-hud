@@ -77,8 +77,7 @@ function addTotals(totals, b, sign) {
   totals.requests = Math.max(0, totals.requests + sign)
 }
 
-const SEP = String.fromCharCode(0);
-const bucketKey = (rec) => `${rec.provider ?? ''}${SEP}${rec.model ?? ''}${SEP}${rec.tier}`
+const bucketKey = (rec) => `${rec.provider ?? ''}\u0000${rec.model ?? ''}\u0000${rec.tier}`
 
 function addBucket(map, rec, sign) {
   const key = bucketKey(rec)

@@ -3,7 +3,7 @@
 Reasonix Token HUD 的手机原生适配版：不依赖 Harness Web Client，直接在 dsh-go 的输入框上方显示一条实时状态。
 
 - npm：`reasonix-token-hud-dshgo`
-- GitHub：<https://github.com/zjkl0330/dsh-reasonix-token-hud/tree/main/dshgo>
+- GitHub：<https://github.com/beijiangwx/dsh-reasonix-token-hud/tree/main/dshgo>
 - Cordis（网页 / 桌面）版仍是 `reasonix-token-hud`，两者互不干扰。
 
 ## 安装
